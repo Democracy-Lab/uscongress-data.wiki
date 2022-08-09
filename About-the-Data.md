@@ -11,5 +11,4 @@ There are a few minor differences between the Daily Edition and the Bound editio
 ### What Does it Mean that the Exported Data is "Analysis Ready"?
 The Daily Editions on "congress.gov" are made up of large blocks of text embedded within the HTML of the site. No distinction is made between key sections, for example, the text making up a speech and the text making up a speaker's name. Therefore, if the data were scraped from "congress.gov" without additional post-processing, the user would just be handed a large block of text.
 
-CDS formats the data to make it more meaningful for analysis. It identifies ENETER 
-
+CDS identifies key fields in the data and formats it to make it more meaningful for analysis. The exported data is a .csv file with fields for: url, date, title (of record), speaker, and text. 
