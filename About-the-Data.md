@@ -1,4 +1,3 @@
-### About the Data
 The Congressional Record is the official record of the proceedings and debates of the United States Congress (from 1873 to the present moment). It is published online daily when Congress is in session. 
 
 It can be confusing how many different versions of data are produced by Congress. This section gives a high level overview of the data collected by CDS. 
