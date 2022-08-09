@@ -8,4 +8,8 @@ CDS collects the plain text versions of the Daily Edition of the U.S. Congressio
 
 There are a few minor differences between the Daily Edition and the Bound edition. These differences have to do with pagination, name prefixing, and other conventions of the like. For a full description of the differences between the two versions, see [Gov Info](https://www.govinfo.gov/help/crecb).  
 
-### What Does it Mean that the Data is "Analysis Ready"?
+### What Does it Mean that the Exported Data is "Analysis Ready"?
+The Daily Editions on "congress.gov" are made up of large blocks of text embedded within the HTML of the site. No distinction is made between key sections, for example, the text making up a speech and the text making up a speaker's name. Therefore, if the data were scraped from "congress.gov" without additional post-processing, the user would just be handed a large block of text.
+
+CDS formats the data to make it more meaningful for analysis. It identifies ENETER 
+
